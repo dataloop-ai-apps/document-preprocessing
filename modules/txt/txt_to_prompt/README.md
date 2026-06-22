@@ -2,7 +2,7 @@
 
 ## Overview
 
-This application converts text items (`.txt`) into prompt items (`PromptItem`) for use with model inference in Dataloop pipelines. It reads the content of a text file, wraps it as a user message in a `PromptItem`, and uploads the result to the dataset.
+This application converts text items (`.txt`) into prompt items (`PromptItem`) for use with model inference in DDOE pipelines. It reads the content of a text file, wraps it as a user message in a `PromptItem`, and uploads the result to the dataset.
 
 An optional system prompt can be configured to prepend instructions or context to each prompt item.
 

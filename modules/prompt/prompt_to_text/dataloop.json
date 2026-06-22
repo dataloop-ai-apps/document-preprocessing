@@ -6,8 +6,8 @@
   "description": "Extract model responses from prompt items (after VLM prediction) and upload them as text items.",
   "attributes": {
     "Category": "Application",
-    "Provider": "Dataloop",
-    "Deployed By": "Dataloop",
+    "Provider": "DDOE",
+    "Deployed By": "DDOE",
     "License": "Apache 2.0",
     "Application Type": [
       "Pipeline Node"

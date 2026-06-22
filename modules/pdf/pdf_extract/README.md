@@ -1,14 +1,14 @@
 # PDF Extraction
 
-This app extracts text and optionally images from PDF files and uploads them as text and image files to Dataloop. 
+This app extracts text and optionally images from PDF files and uploads them as text and image files to DDOE. 
 The extracted content includes individual page text and can also include images from each page of the PDF.
 
 ## Parameters
 
-The following parameters can be controlled via the Dataloop node panel:
+The following parameters can be controlled via the DDOE node panel:
 
 - `extract images`: A boolean parameter that determines whether images from the PDF should be extracted. Default is `False`.
-- `remote path for extractions`: The path where the extracted text and image files will be saved in the Dataloop dataset after processing.
+- `remote path for extractions`: The path where the extracted text and image files will be saved in the DDOE dataset after processing.
 
 ### Methods
 
@@ -16,10 +16,10 @@ The following parameters can be controlled via the Dataloop node panel:
 
 This method handles the PDF extraction process:
 
-1. Downloads the PDF file from Dataloop.
+1. Downloads the PDF file from DDOE.
 2. Extracts text content from each page of the PDF and saves it as individual TXT files.
 3. Optionally, extracts images from each page and saves them as separate image files.
-4. Uploads the extracted content (text and/or images) as new items to Dataloop.
+4. Uploads the extracted content (text and/or images) as new items to DDOE.
 
 #### `extract_text_from_pdf(pdf_path: str) -> List[str]`
 

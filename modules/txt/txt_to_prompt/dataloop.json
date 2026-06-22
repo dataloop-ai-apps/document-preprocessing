@@ -6,8 +6,8 @@
   "description": "Convert text items into prompt items for model inference. Reads a .txt file, wraps its content as a user prompt in a PromptItem, and uploads it to the dataset.",
   "attributes": {
     "Category": "Application",
-    "Provider": "Dataloop",
-    "Deployed By": "Dataloop",
+    "Provider": "DDOE",
+    "Deployed By": "DDOE",
     "License": "Apache 2.0",
     "Application Type": [
       "Pipeline Node"

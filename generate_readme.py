@@ -20,10 +20,10 @@ def find_readmes(base_path):
 def write_main_readme(main_readme_path, readmes, manifest_data, base_path):
     with open(main_readme_path, "w", encoding="utf-8") as file:
         file.write(
-            "# Dataloop Documents Preprocessing Applications 📄✨\n\n"
-            "Welcome to the Documents Preprocessing Applications repository for the [Dataloop platform](https://dataloop.ai/)! 🎉 Here, you'll find a suite of powerful tools designed to transform and manage your document files with ease. "
+            "# DDOE Documents Preprocessing Applications 📄✨\n\n"
+            "Welcome to the Documents Preprocessing Applications repository for the [DDOE platform](https://dataloop.ai/)! 🎉 Here, you'll find a suite of powerful tools designed to transform and manage your document files with ease. "
             "Whether you're extracting content, chunking text, or sanitizing presentations, our applications are here to streamline your workflow and enhance your data processing capabilities. "
-            "Explore more in the [Dataloop Marketplace](https://dataloop.ai/platform/marketplace/) to find additional resources and tools. "
+            "Explore more in the [DDOE Marketplace](https://dataloop.ai/platform/marketplace/) to find additional resources and tools. "
             "Let's dive in and explore the magic of document preprocessing! 🚀\n\n"
             "## Features 🌟\n\n"
             "- **Content Extraction**: Effortlessly extract text from various file formats.\n"
@@ -45,17 +45,17 @@ def write_main_readme(main_readme_path, readmes, manifest_data, base_path):
             file.write(content)
             file.write("\n</details>\n\n")
 
-        # Add Dataloop Manifest (DPK) Explanation
+        # Add DDOE Manifest (DPK) Explanation
         file.write(
-            "## Dataloop Manifest (DPK) Explanation 📜\n\n"
+            "## DDOE Manifest (DPK) Explanation 📜\n\n"
             "This section provides an explanation of the [Word to Txt manifest](modules/doc/doc_extract/dataloop.json), which can be used as an example for a *pipeline node* application.\n\n"
-            "### Dataloop Applications\n"
-            "Dataloop Applications are extensions that integrate seamlessly into the Dataloop ecosystem, providing custom panels, SDK features, and components to enhance your workflow. "
-            "For more information, visit the [Dataloop Applications Introduction](https://developers.dataloop.ai/tutorials/applications/introduction/chapter).\n\n"
-            "### DPK (Dataloop Package Kit)\n"
-            "The DPK is a comprehensive package that includes everything needed for your application to function within the Dataloop platform. "
+            "### DDOE Applications\n"
+            "DDOE Applications are extensions that integrate seamlessly into the DDOE ecosystem, providing custom panels, SDK features, and components to enhance your workflow. "
+            "For more information, visit the [DDOE Applications Introduction](https://developers.dataloop.ai/tutorials/applications/introduction/chapter).\n\n"
+            "### DPK (DDOE Package Kit)\n"
+            "The DPK is a comprehensive package that includes everything needed for your application to function within the DDOE platform. "
             "It contains modules, panels, source code, tests, and the `dataloop.json` manifest, which acts as the application's blueprint.\n\n"
-            "The Dataloop Manifest (DPK) provides metadata and configuration details for deploying and managing applications on the Dataloop platform. "
+            "The DDOE Manifest (DPK) provides metadata and configuration details for deploying and managing applications on the DDOE platform. "
             "Here's an explanation of the key components in the manifest:\n\n"
             "- **Name**: The identifier for the application package.\n"
             "- **Display Name**: A user-friendly name for the application.\n"

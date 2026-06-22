@@ -11,15 +11,15 @@ logger = logging.getLogger(name=__name__)
 
 class ServiceRunner(dl.BaseServiceRunner):
     """
-    This Service contains functions for converting pdf dataloop item to an image dataloop item.
+    This Service contains functions for converting pdf DDOE item to an image DDOE item.
     """
 
     @staticmethod
     def pdf_item_to_images(item: dl.Item) -> List[dl.Item]:
         """
-        Convert pdf dataloop item to an image item.
-        :param item: pdf dataloop item.
-        :param context: Dataloop context to set if to use replace modality for visualize the item in the platform.
+        Convert pdf DDOE item to an image item.
+        :param item: pdf DDOE item.
+        :param context: DDOE context to set if to use replace modality for visualize the item in the platform.
         :return:
         """
 

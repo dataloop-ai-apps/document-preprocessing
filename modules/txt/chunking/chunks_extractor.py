@@ -34,14 +34,14 @@ class ChunksExtractor(dl.BaseServiceRunner):
         overlap between chunks.
 
         Args:
-            item (dl.Item): The Dataloop item containing the original text file to be chunked.
-            context (dl.Context): The Dataloop context providing parameters for chunking, including:
+            item (dl.Item): The DDOE item containing the original text file to be chunked.
+            context (dl.Context): The DDOE context providing parameters for chunking, including:
                 - `chunking_strategy` (str): The strategy for splitting text.
                 - `max_chunk_size` (int): The maximum number of characters per chunk.
                 - `chunk_overlap` (int): The number of overlapping characters between consecutive chunks.
 
         Returns:
-            List[dl.Item]: A list of Dataloop items, each representing a chunk of the original text file.
+            List[dl.Item]: A list of DDOE items, each representing a chunk of the original text file.
         """
         tic = time.time()
         node = context.node
@@ -82,19 +82,19 @@ class ChunksExtractor(dl.BaseServiceRunner):
     @staticmethod
     def upload_chunks(chunks, item, remote_path_for_chunks, metadata):
         """
-        Saves each text chunk as a separate file, uploads the files as Dataloop items, and removes local copies.
+        Saves each text chunk as a separate file, uploads the files as DDOE items, and removes local copies.
 
         This function takes a list of text chunks, saves each chunk to a unique text file, and uploads these files
-        to the Dataloop platform in bulk. Each uploaded file is associated with the original item metadata.
+        to the DDOE platform in bulk. Each uploaded file is associated with the original item metadata.
 
         Args:
             chunks (List[str]): A list of text chunks to be saved and uploaded.
-            item (dl.Item): The original Dataloop item that the chunks are derived from.
+            item (dl.Item): The original DDOE item that the chunks are derived from.
             metadata (dict): Metadata to associate with each uploaded chunk item, including any relevant system tags.
             remote_path_for_chunks (str): Remote path for the created chunks.
 
         Returns:
-            List[dl.Item]: A list of uploaded Dataloop items, each representing a chunk of the original text file.
+            List[dl.Item]: A list of uploaded DDOE items, each representing a chunk of the original text file.
 
         Raises:
             dl.PlatformException: If no items were uploaded successfully.
@@ -186,13 +186,13 @@ class ChunksExtractor(dl.BaseServiceRunner):
 
     def clean_multiple_chunks(self, items: [dl.Item], context: dl.Context) -> List[dl.Item]:
         """
-        Preprocesses multiple text chunk items in a Dataloop dataset by cleaning and optionally spell-checking each chunk.
+        Preprocesses multiple text chunk items in a DDOE dataset by cleaning and optionally spell-checking each chunk.
 
         This function downloads each text item in the provided list, processes the text based on the context settings,
         and saves the cleaned text to new chunk files. Optionally, it performs spell correction if enabled in the context.
 
         Args:
-            item dl.Item]: A Dataloop text item.
+            item dl.Item]: A DDOE text item.
             context (dl.Context): Context configuration specifying whether to apply spell-checking.
 
         Returns:
@@ -233,16 +233,16 @@ class ChunksExtractor(dl.BaseServiceRunner):
 
         This function downloads the text item, applies a series of cleaning functions, optionally performs spell
         correction, and saves the cleaned text as a new chunk file. It then uploads the cleaned chunk back to the
-        Dataloop dataset with metadata indicating the processing status.
+        DDOE dataset with metadata indicating the processing status.
 
         Args:
             pbar (tqdm): Progress bar instance to track progress.
-            item (dl.Item): The Dataloop text item representing a chunk of the original file.
+            item (dl.Item): The DDOE text item representing a chunk of the original file.
             to_correct_spelling (bool, optional): Whether to apply spell-checking using autocorrect. Defaults to True.
             remote_path_for_clean_chunks (str) : Remote path for the clean chunks.
 
         Returns:
-            dl.Item: The cleaned text chunk item uploaded back to the Dataloop dataset.
+            dl.Item: The cleaned text chunk item uploaded back to the DDOE dataset.
         """
         # Create a partial function for cleaner1 with the specified parameters for clean function of unstructured-io
         cleaner1_partial = partial(

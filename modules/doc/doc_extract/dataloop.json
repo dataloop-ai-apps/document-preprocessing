@@ -6,8 +6,8 @@
   "description": "An application for converting Word to Txt items",
   "attributes": {
     "Category": "Application",
-    "Provider": "Dataloop",
-    "Deployed By": "Dataloop",
+    "Provider": "DDOE",
+    "Deployed By": "DDOE",
     "License": "Apache 2.0",
     "Application Type": [
       "Pipeline Node"
