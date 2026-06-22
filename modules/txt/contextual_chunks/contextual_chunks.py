@@ -14,7 +14,7 @@ class ServiceRunner(dl.BaseServiceRunner):
         Creates Contextual prompt item from a txt chunk item.
 
         :param item: Chunk item
-        :param context: The Dataloop context providing parameters for chunking, including:
+        :param context: The DDOE context providing parameters for chunking, including:
                 - `remote_path` (str): The remote path for uploading the prompt chunk.
         """
 
@@ -80,7 +80,7 @@ class ServiceRunner(dl.BaseServiceRunner):
 
         :param item: Prompt item.
         :param item: Model entity generated the response.
-        :param context: The Dataloop context providing parameters for chunking, including:
+        :param context: The DDOE context providing parameters for chunking, including:
                 - `remote_path` (str): The remote path for uploading the prompt chunk.
                 - `overwrite_chunk` (bool): Whether to create a new chunk item or overwrite the original chunk.
         """

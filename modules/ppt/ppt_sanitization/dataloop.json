@@ -6,8 +6,8 @@
   "description": "An application for sanitizing PPT files from all sorts of visual identities",
   "attributes": {
     "Category": "Application",
-    "Provider": "Dataloop",
-    "Deployed By": "Dataloop",
+    "Provider": "DDOE",
+    "Deployed By": "DDOE",
     "Application Type": [
       "Pipeline Node"
     ],

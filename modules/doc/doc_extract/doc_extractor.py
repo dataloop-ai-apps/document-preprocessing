@@ -16,8 +16,8 @@ class DocExtractor(dl.BaseServiceRunner):
         Extracts a DOC/DOCX file item and uploads it as a TXT file.
 
         Args:
-            context (dl.Context): Dataloop context to determine whether to extract tables from the original file.
-            item (dl.Item): Dataloop item, either DOC or DOCX file.
+            context (dl.Context): DDOE context to determine whether to extract tables from the original file.
+            item (dl.Item): DDOE item, either DOC or DOCX file.
 
         Returns:
             dl.Item: New text item containing the extracted content in TXT format.

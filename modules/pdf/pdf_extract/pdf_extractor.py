@@ -22,8 +22,8 @@ class PdfExtractor(dl.BaseServiceRunner):
         """
         The extracting text from pdf item and uploading it as a text file.
 
-        :param item: Dataloop item, pdf file
-        :return: Text Dataloop item
+        :param item: DDOE item, pdf file
+        :return: Text DDOE item
         """
         node = context.node
         extract_images = node.metadata['customNodeConfig']['extract_images']

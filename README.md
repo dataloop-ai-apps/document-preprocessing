@@ -1,6 +1,6 @@
-# Dataloop Documents Preprocessing Applications 📄✨
+# DDOE Documents Preprocessing Applications 📄✨
 
-Welcome to the Documents Preprocessing Applications repository for the [Dataloop platform](https://dataloop.ai/)! 🎉 Here, you'll find a suite of powerful tools designed to transform and manage your document files with ease. Whether you're extracting content, chunking text, or sanitizing presentations, our applications are here to streamline your workflow and enhance your data processing capabilities. Explore more in the [Dataloop Marketplace](https://dataloop.ai/platform/marketplace/) to find additional resources and tools. Let's dive in and explore the magic of document preprocessing! 🚀
+Welcome to the Documents Preprocessing Applications repository for the [DDOE platform](https://dataloop.ai/)! 🎉 Here, you'll find a suite of powerful tools designed to transform and manage your document files with ease. Whether you're extracting content, chunking text, or sanitizing presentations, our applications are here to streamline your workflow and enhance your data processing capabilities. Explore more in the [DDOE Marketplace](https://dataloop.ai/platform/marketplace/) to find additional resources and tools. Let's dive in and explore the magic of document preprocessing! 🚀
 
 ## Features 🌟
 
@@ -17,16 +17,16 @@ All apps can be found in the `Marketplace` under the `Applications` tab. Get sta
 # DOC Extraction
 
 This app extracts content from DOC/DOCX files and uploads it as a TXT file. The extracted content includes paragraphs
-and optionally tables. The service is designed to be used within a Dataloop environment and allows for customizing the
+and optionally tables. The service is designed to be used within a DDOE environment and allows for customizing the
 extraction process, including whether to extract tables from the document.
 
 ## Parameters
 
-The following parameters can be controlled via the Dataloop node panel:
+The following parameters can be controlled via the DDOE node panel:
 
 - `extract tables`: A boolean parameter that determines whether tables in the DOCX file should be extracted. Default
   is `True`.
-- `remote path for extractions`: The path where the extracted TXT files will be saved in Dataloop dataset after
+- `remote path for extractions`: The path where the extracted TXT files will be saved in DDOE dataset after
   processing.
 
 ### Methods
@@ -35,10 +35,10 @@ The following parameters can be controlled via the Dataloop node panel:
 
 This method handles the extraction process:
 
-1. Downloads the DOC or DOCX file from Dataloop.
+1. Downloads the DOC or DOCX file from DDOE.
 2. Converts `.doc` files to `.docx` if needed.
 3. Extracts the text content from the DOCX file, including tables if specified.
-4. Uploads the extracted content as a new TXT item to Dataloop.
+4. Uploads the extracted content as a new TXT item to DDOE.
 
 #### `extract_content(docx_path, local_path, extract_tables=True)`
 
@@ -56,15 +56,15 @@ Extracts text from a DOCX file, optionally including tables:
 
 # PDF Extraction
 
-This app extracts text and optionally images from PDF files and uploads them as text and image files to Dataloop. 
+This app extracts text and optionally images from PDF files and uploads them as text and image files to DDOE. 
 The extracted content includes individual page text and can also include images from each page of the PDF.
 
 ## Parameters
 
-The following parameters can be controlled via the Dataloop node panel:
+The following parameters can be controlled via the DDOE node panel:
 
 - `extract images`: A boolean parameter that determines whether images from the PDF should be extracted. Default is `False`.
-- `remote path for extractions`: The path where the extracted text and image files will be saved in the Dataloop dataset after processing.
+- `remote path for extractions`: The path where the extracted text and image files will be saved in the DDOE dataset after processing.
 
 ### Methods
 
@@ -72,10 +72,10 @@ The following parameters can be controlled via the Dataloop node panel:
 
 This method handles the PDF extraction process:
 
-1. Downloads the PDF file from Dataloop.
+1. Downloads the PDF file from DDOE.
 2. Extracts text content from each page of the PDF and saves it as individual TXT files.
 3. Optionally, extracts images from each page and saves them as separate image files.
-4. Uploads the extracted content (text and/or images) as new items to Dataloop.
+4. Uploads the extracted content (text and/or images) as new items to DDOE.
 
 #### `extract_text_from_pdf(pdf_path: str) -> List[str]`
 
@@ -99,13 +99,13 @@ Extracts images from the PDF file:
 
 # PDF to Image Conversion
 
-This service converts PDF files from Dataloop items into image files and uploads them as new image items.
+This service converts PDF files from DDOE items into image files and uploads them as new image items.
 It processes each page of the PDF, converts it to an image, and can also apply a modality to visualize the image in
-Dataloop.
+DDOE.
 
 ## Parameters
 
-The following parameters can be controlled via the Dataloop node panel:
+The following parameters can be controlled via the DDOE node panel:
 
 - `apply_modality`: A boolean parameter that determines whether to replace the modality of the original PDF item with
   the newly created image item.
@@ -117,9 +117,9 @@ The following parameters can be controlled via the Dataloop node panel:
 This method handles the conversion process:
 
 1. Verifies that the provided item is a PDF.
-2. Downloads the PDF item locally from Dataloop.
+2. Downloads the PDF item locally from DDOE.
 3. Converts each page of the PDF to an image (PNG format).
-4. Uploads the generated images to Dataloop as new image items.
+4. Uploads the generated images to DDOE as new image items.
 5. Optionally applies a modality to the first image item to visualize it in place of the original PDF.
 6. Deletes the local temporary files after processing.
 
@@ -148,11 +148,11 @@ This method applies a modality to replace the PDF item with the image item for v
 This service sanitizes PowerPoint presentations by removing sensitive information and visual identity elements. 
 It processes the slides to replace company names, personal names, locations, currency symbols, and other sensitive 
 content with placeholders. Additionally, it identifies visual elements like logos and replaces them with black images. 
-The cleaned PowerPoint presentation is then uploaded as a new item in Dataloop.
+The cleaned PowerPoint presentation is then uploaded as a new item in DDOE.
 
 ## Parameters
 
-The following parameters can be controlled via the Dataloop node panel:
+The following parameters can be controlled via the DDOE node panel:
 
 - `element`: Specifies the type of content to sanitize in the PowerPoint presentation. Options are:
   - `text`: Sanitizes textual content.
@@ -179,10 +179,10 @@ This method processes text shapes in the slide:
 
 This method sanitizes the content of a PowerPoint presentation:
 
-1. Downloads the PowerPoint presentation from Dataloop.
+1. Downloads the PowerPoint presentation from DDOE.
 2. Creates a new presentation with sanitized content.
 3. Iterates through all slides and processes each shape based on the specified element (`text` or `image`).
-4. Uploads the sanitized presentation as a new item to Dataloop.
+4. Uploads the sanitized presentation as a new item to DDOE.
 
 #### `sanitize_text(item: dl.Item) -> dl.Item`
 
@@ -199,7 +199,7 @@ This method sanitizes the visual identity elements (such as logos) in a PowerPoi
 
 # Chunks Cleaner and Extractor Apps
 
-This service contains two apps designed to preprocess and manage text data in Dataloop.
+This service contains two apps designed to preprocess and manage text data in DDOE.
 
 ## Chunks Cleaner
 
@@ -207,15 +207,15 @@ The **Chunks Cleaner** app cleans text chunks by removing unnecessary elements s
 
 ## Parameters
 
-The following parameters can be controlled via the Dataloop node panel:
+The following parameters can be controlled via the DDOE node panel:
 
 - `to_correct_spelling`: A boolean parameter that determines whether to use autocorrect library for correct spelling.
 
 ### Usage
-1. Download text chunks from Dataloop.
+1. Download text chunks from DDOE.
 2. Clean the chunks by removing unwanted text elements.
 3. Optionally, apply spell-checking.
-4. Upload the cleaned chunks back to Dataloop.
+4. Upload the cleaned chunks back to DDOE.
 
 # Chunks Extractor
 
@@ -224,7 +224,7 @@ The **Chunks Extractor** app splits a `.txt` file into smaller chunks based on d
 
 ## Parameters
 
-The following parameters can be controlled via the Dataloop node panel:
+The following parameters can be controlled via the DDOE node panel:
 
 - `chunking_strategy`: Defines the strategy for chunking the text. This can be set to different methods like fixed-size chunks or sentence-based chunking using NLTK.
 - `max_chunk_size`: The maximum size (in characters) allowed for each chunk.
@@ -234,9 +234,9 @@ The following parameters can be controlled via the Dataloop node panel:
 
 ## Usage
 
-1. Download a `.txt` file from Dataloop.
+1. Download a `.txt` file from DDOE.
 2. Split the file into smaller chunks.
-3. Upload the chunks back to Dataloop.
+3. Upload the chunks back to DDOE.
 
 ## Acknowledgments 
 This application makes use of the following open-source projects: 
@@ -257,7 +257,7 @@ We greatly appreciate the efforts of the open-source community!
 
 This app handles the creation of contextual chunks of text items.
 It generates prompts from a chunk item, to send to a generate model and processes the responses from a model as the
-chunk's context to improve search retrieval of chunks within a RAG process. The service is built using Dataloop's sdk and offers
+chunk's context to improve search retrieval of chunks within a RAG process. The service is built using DDOE's sdk and offers
 functionalities for creating and uploading contextual chunks and their responses.
 
 ## Features
@@ -267,8 +267,8 @@ functionalities for creating and uploading contextual chunks and their responses
 This method creates a prompt item from a text chunk item.
 
 - **Parameters**:
-    - `item`: A Dataloop item representing a chunk of text.
-    - `context`: The Dataloop context providing parameters for chunking, including:
+    - `item`: A DDOE item representing a chunk of text.
+    - `context`: The DDOE context providing parameters for chunking, including:
         - `remote_path` (str): The remote path for uploading the prompt chunk.
 
 ### 2. `contextual_prompt`:
@@ -288,7 +288,7 @@ The model's response considered as the context of the chunk.
 - **Parameters**:
     - `item`: The prompt item to which the response will be added.
     - `model`: The model that generated the response (the context).
-    - `context`: The Dataloop context with configuration parameters, such as:
+    - `context`: The DDOE context with configuration parameters, such as:
         - `remote_path` (str): The remote path for uploading the updated chunk.
         - `overwrite_chunk` (bool): Whether to overwrite the original chunk or create a new one.
 
@@ -303,17 +303,17 @@ the model to provide a succinct context for the chunk, enhancing its relevance d
 
 </details>
 
-## Dataloop Manifest (DPK) Explanation 📜
+## DDOE Manifest (DPK) Explanation 📜
 
 This section provides an explanation of the [Word to Txt manifest](modules/doc/doc_extract/dataloop.json), which can be used as an example for a *pipeline node* application.
 
-### Dataloop Applications
-Dataloop Applications are extensions that integrate seamlessly into the Dataloop ecosystem, providing custom panels, SDK features, and components to enhance your workflow. For more information, visit the [Dataloop Applications Introduction](https://developers.dataloop.ai/tutorials/applications/introduction/chapter).
+### DDOE Applications
+DDOE Applications are extensions that integrate seamlessly into the DDOE ecosystem, providing custom panels, SDK features, and components to enhance your workflow. For more information, visit the [DDOE Applications Introduction](https://developers.dataloop.ai/tutorials/applications/introduction/chapter).
 
-### DPK (Dataloop Package Kit)
-The DPK is a comprehensive package that includes everything needed for your application to function within the Dataloop platform. It contains modules, panels, source code, tests, and the `dataloop.json` manifest, which acts as the application's blueprint.
+### DPK (DDOE Package Kit)
+The DPK is a comprehensive package that includes everything needed for your application to function within the DDOE platform. It contains modules, panels, source code, tests, and the `dataloop.json` manifest, which acts as the application's blueprint.
 
-The Dataloop Manifest (DPK) provides metadata and configuration details for deploying and managing applications on the Dataloop platform. Here's an explanation of the key components in the manifest:
+The DDOE Manifest (DPK) provides metadata and configuration details for deploying and managing applications on the DDOE platform. Here's an explanation of the key components in the manifest:
 
 - **Name**: The identifier for the application package.
 - **Display Name**: A user-friendly name for the application.

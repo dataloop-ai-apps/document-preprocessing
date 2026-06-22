@@ -2,7 +2,7 @@
 
 This app handles the creation of contextual chunks of text items.
 It generates prompts from a chunk item, to send to a generate model and processes the responses from a model as the
-chunk's context to improve search retrieval of chunks within a RAG process. The service is built using Dataloop's sdk and offers
+chunk's context to improve search retrieval of chunks within a RAG process. The service is built using DDOE's sdk and offers
 functionalities for creating and uploading contextual chunks and their responses.
 
 ## Features
@@ -12,8 +12,8 @@ functionalities for creating and uploading contextual chunks and their responses
 This method creates a prompt item from a text chunk item.
 
 - **Parameters**:
-    - `item`: A Dataloop item representing a chunk of text.
-    - `context`: The Dataloop context providing parameters for chunking, including:
+    - `item`: A DDOE item representing a chunk of text.
+    - `context`: The DDOE context providing parameters for chunking, including:
         - `remote_path` (str): The remote path for uploading the prompt chunk.
 
 ### 2. `contextual_prompt`:
@@ -33,7 +33,7 @@ The model's response considered as the context of the chunk.
 - **Parameters**:
     - `item`: The prompt item to which the response will be added.
     - `model`: The model that generated the response (the context).
-    - `context`: The Dataloop context with configuration parameters, such as:
+    - `context`: The DDOE context with configuration parameters, such as:
         - `remote_path` (str): The remote path for uploading the updated chunk.
         - `overwrite_chunk` (bool): Whether to overwrite the original chunk or create a new one.
 

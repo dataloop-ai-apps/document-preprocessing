@@ -1,6 +1,6 @@
 # PDF to Image Conversion
 
-This service converts PDF files from Dataloop items into image files and uploads them as new image items.
+This service converts PDF files from DDOE items into image files and uploads them as new image items.
 It processes each page of the PDF and converts it to an image.
 
 ### Methods
@@ -10,9 +10,9 @@ It processes each page of the PDF and converts it to an image.
 This method handles the conversion process:
 
 1. Verifies that the provided item is a PDF.
-2. Downloads the PDF item locally from Dataloop.
+2. Downloads the PDF item locally from DDOE.
 3. Converts each page of the PDF to an image (PNG format).
-4. Uploads the generated images to Dataloop as new image items.
+4. Uploads the generated images to DDOE as new image items.
 
 #### `convert_pdf_to_image(file_path: str) -> List`
 

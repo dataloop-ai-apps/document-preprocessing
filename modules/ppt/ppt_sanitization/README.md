@@ -3,11 +3,11 @@
 This service sanitizes PowerPoint presentations by removing sensitive information and visual identity elements. 
 It processes the slides to replace company names, personal names, locations, currency symbols, and other sensitive 
 content with placeholders. Additionally, it identifies visual elements like logos and replaces them with black images. 
-The cleaned PowerPoint presentation is then uploaded as a new item in Dataloop.
+The cleaned PowerPoint presentation is then uploaded as a new item in DDOE.
 
 ## Parameters
 
-The following parameters can be controlled via the Dataloop node panel:
+The following parameters can be controlled via the DDOE node panel:
 
 - `element`: Specifies the type of content to sanitize in the PowerPoint presentation. Options are:
   - `text`: Sanitizes textual content.
@@ -34,10 +34,10 @@ This method processes text shapes in the slide:
 
 This method sanitizes the content of a PowerPoint presentation:
 
-1. Downloads the PowerPoint presentation from Dataloop.
+1. Downloads the PowerPoint presentation from DDOE.
 2. Creates a new presentation with sanitized content.
 3. Iterates through all slides and processes each shape based on the specified element (`text` or `image`).
-4. Uploads the sanitized presentation as a new item to Dataloop.
+4. Uploads the sanitized presentation as a new item to DDOE.
 
 #### `sanitize_text(item: dl.Item) -> dl.Item`
 
