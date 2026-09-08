@@ -35,7 +35,7 @@
             "queueLength": 100
           }
         },
-        "executionTimeout": 60,
+        "executionTimeout": 120,
         "drainTime": 10
       }
     ],
